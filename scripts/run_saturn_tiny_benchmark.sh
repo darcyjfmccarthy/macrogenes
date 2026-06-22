@@ -26,13 +26,25 @@ METRIC_BATCH_SIZE="${METRIC_BATCH_SIZE:-512}"
 
 PRETRAIN_LR="${PRETRAIN_LR:-0.0005}"
 METRIC_LR="${METRIC_LR:-0.001}"
+PRETRAIN="${PRETRAIN:-true}"
+PRETRAIN_MODEL_PATH="${PRETRAIN_MODEL_PATH:-}"
+METRIC_MODEL_PATH="${METRIC_MODEL_PATH:-}"
+FINETUNE_OBJECTIVE="${FINETUNE_OBJECTIVE:-labeled}"
+TEACHER_ARTIFACTS_PATH="${TEACHER_ARTIFACTS_PATH:-}"
+POLLING_FREQ="${POLLING_FREQ:-5}"
+TOPOLOGY_WEIGHT="${TOPOLOGY_WEIGHT:-0.1}"
+TOPOLOGY_TEMPERATURE="${TOPOLOGY_TEMPERATURE:-0.1}"
+OT_EPSILON="${OT_EPSILON:-0.05}"
+OT_MASS="${OT_MASS:-0.8}"
+OT_ITERATIONS="${OT_ITERATIONS:-50}"
+ADVERSARIAL_MAX_WEIGHT="${ADVERSARIAL_MAX_WEIGHT:-0.1}"
 PE_SIM_PENALTY="${PE_SIM_PENALTY:-0.2}"
 L1_PENALTY="${L1_PENALTY:-0.0}"
 CENTROID_SCORE_FUNC="${CENTROID_SCORE_FUNC:-default}"
 
 mkdir -p "$WORK_DIR" "$(dirname "$CENTROIDS_INIT_PATH")"
 
-python fabio-saturn/train-saturn.py \
+COMMAND=(python fabio-saturn/train-saturn.py \
   --in_data "$IN_DATA" \
   --work_dir "$WORK_DIR" \
   --device "$DEVICE" \
@@ -44,13 +56,34 @@ python fabio-saturn/train-saturn.py \
   --model_dim "$MODEL_DIM" \
   --hidden_dim "$HIDDEN_DIM" \
   --pretrain_epochs "$PRETRAIN_EPOCHS" \
+  --pretrain "$PRETRAIN" \
   --epochs "$METRIC_EPOCHS" \
   --pretrain_batch_size "$PRETRAIN_BATCH_SIZE" \
   --batch_size "$METRIC_BATCH_SIZE" \
   --pretrain_lr "$PRETRAIN_LR" \
   --metric_lr "$METRIC_LR" \
+  --finetune_objective "$FINETUNE_OBJECTIVE" \
+  --polling_freq "$POLLING_FREQ" \
+  --topology_weight "$TOPOLOGY_WEIGHT" \
+  --topology_temperature "$TOPOLOGY_TEMPERATURE" \
+  --ot_epsilon "$OT_EPSILON" \
+  --ot_mass "$OT_MASS" \
+  --ot_iterations "$OT_ITERATIONS" \
+  --adversarial_max_weight "$ADVERSARIAL_MAX_WEIGHT" \
   --embedding_model ESM1b \
   --centroid_score_func "$CENTROID_SCORE_FUNC" \
   --centroids_init_path "$CENTROIDS_INIT_PATH" \
   --pe_sim_penalty "$PE_SIM_PENALTY" \
-  --l1_penalty "$L1_PENALTY"
+  --l1_penalty "$L1_PENALTY")
+
+if [[ -n "$PRETRAIN_MODEL_PATH" ]]; then
+  COMMAND+=(--pretrain_model_path "$PRETRAIN_MODEL_PATH")
+fi
+if [[ -n "$METRIC_MODEL_PATH" ]]; then
+  COMMAND+=(--metric_model_path "$METRIC_MODEL_PATH")
+fi
+if [[ -n "$TEACHER_ARTIFACTS_PATH" ]]; then
+  COMMAND+=(--teacher_artifacts_path "$TEACHER_ARTIFACTS_PATH")
+fi
+
+"${COMMAND[@]}"

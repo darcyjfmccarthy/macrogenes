@@ -1,0 +1,52 @@
+/home/darcy/miniconda3/envs/saturn/lib/python3.10/site-packages/louvain/__init__.py:54: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import get_distribution, DistributionNotFound
+Using Device 0
+Set seed to 0
+After loading the anndata a_queenslandica View of AnnData object with n_obs × n_vars = 804 × 44719
+    obs: 'organ', 'cellType', 'species', 'species_type_label', 'truth_labels', 'ref_labels'
+After loading the anndata c_elegans View of AnnData object with n_obs × n_vars = 5275 × 11950
+    obs: 'organ', 'cellType', 'species', 'species_type_label', 'truth_labels', 'ref_labels'
+After loading the anndata c_gigas View of AnnData object with n_obs × n_vars = 2207 × 15879
+    obs: 'organ', 'cellType', 'species', 'species_type_label', 'truth_labels', 'ref_labels'
+    obsm: 'X_umap'
+After loading the anndata c_hemisphaerica View of AnnData object with n_obs × n_vars = 2788 × 17674
+    obs: 'organ', 'cellType', 'species', 'species_type_label', 'truth_labels', 'ref_labels'
+    obsm: 'X_nca', 'X_pca', 'X_tsne', 'X_umap'
+a_queenslandica
+c_elegans
+c_gigas
+c_hemisphaerica
+Loaded centroids and scores
+Loaded Pretrain Model
+Saving Pretrain AnnData
+  0%|          | 0/11 [00:00<?, ?it/s]  9%|▉         | 1/11 [00:00<00:08,  1.24it/s] 18%|█▊        | 2/11 [00:01<00:04,  1.84it/s] 27%|██▋       | 3/11 [00:01<00:03,  2.25it/s] 36%|███▋      | 4/11 [00:01<00:02,  2.54it/s] 45%|████▌     | 5/11 [00:02<00:02,  2.79it/s] 55%|█████▍    | 6/11 [00:02<00:01,  2.95it/s] 64%|██████▎   | 7/11 [00:02<00:01,  3.06it/s] 73%|███████▎  | 8/11 [00:03<00:00,  3.12it/s] 82%|████████▏ | 9/11 [00:03<00:00,  3.17it/s] 91%|█████████ | 10/11 [00:03<00:00,  3.33it/s]100%|██████████| 11/11 [00:03<00:00,  3.51it/s]100%|██████████| 11/11 [00:03<00:00,  2.87it/s]
+-----------------------------
+***STARTING METRIC LEARNING***
+Epoch 1: loss=0.148963, alignment=0.144352, topology=0.046107
+Epoch 2: loss=0.037029, alignment=0.035719, topology=0.013101
+Epoch 3: loss=0.027068, alignment=0.025761, topology=0.013073
+Epoch 4: loss=0.019236, alignment=0.017923, topology=0.013127
+Epoch 5: loss=0.013724, alignment=0.012400, topology=0.013241
+  0%|          | 0/11 [00:00<?, ?it/s]  9%|▉         | 1/11 [00:00<00:02,  4.12it/s] 18%|█▊        | 2/11 [00:00<00:02,  4.15it/s] 27%|██▋       | 3/11 [00:00<00:02,  3.99it/s] 36%|███▋      | 4/11 [00:00<00:01,  4.12it/s] 45%|████▌     | 5/11 [00:01<00:01,  4.01it/s] 55%|█████▍    | 6/11 [00:01<00:01,  4.01it/s] 64%|██████▎   | 7/11 [00:01<00:01,  3.98it/s] 73%|███████▎  | 8/11 [00:02<00:00,  3.92it/s] 82%|████████▏ | 9/11 [00:02<00:00,  3.94it/s] 91%|█████████ | 10/11 [00:02<00:00,  4.01it/s]100%|██████████| 11/11 [00:02<00:00,  4.37it/s]100%|██████████| 11/11 [00:02<00:00,  4.11it/s]
+Epoch 6: loss=0.010426, alignment=0.009107, topology=0.013185
+Epoch 7: loss=0.008451, alignment=0.007133, topology=0.013172
+Epoch 8: loss=0.006640, alignment=0.005318, topology=0.013215
+Epoch 9: loss=0.005650, alignment=0.004335, topology=0.013149
+Epoch 10: loss=0.004890, alignment=0.003570, topology=0.013199
+  0%|          | 0/11 [00:00<?, ?it/s]  9%|▉         | 1/11 [00:00<00:02,  3.97it/s] 18%|█▊        | 2/11 [00:00<00:02,  4.07it/s] 27%|██▋       | 3/11 [00:00<00:02,  3.99it/s] 36%|███▋      | 4/11 [00:00<00:01,  4.04it/s] 45%|████▌     | 5/11 [00:01<00:01,  4.17it/s] 55%|█████▍    | 6/11 [00:01<00:01,  4.24it/s] 64%|██████▎   | 7/11 [00:01<00:00,  4.28it/s] 73%|███████▎  | 8/11 [00:01<00:00,  4.27it/s] 82%|████████▏ | 9/11 [00:02<00:00,  4.28it/s] 91%|█████████ | 10/11 [00:02<00:00,  4.31it/s]100%|██████████| 11/11 [00:02<00:00,  4.41it/s]100%|██████████| 11/11 [00:02<00:00,  4.25it/s]
+Epoch 11: loss=0.004052, alignment=0.002732, topology=0.013202
+Epoch 12: loss=0.003654, alignment=0.002332, topology=0.013221
+Epoch 13: loss=0.003006, alignment=0.001690, topology=0.013166
+Epoch 14: loss=0.003116, alignment=0.001797, topology=0.013184
+Epoch 15: loss=0.002483, alignment=0.001167, topology=0.013166
+  0%|          | 0/11 [00:00<?, ?it/s]  9%|▉         | 1/11 [00:00<00:02,  4.48it/s] 18%|█▊        | 2/11 [00:00<00:02,  4.37it/s] 27%|██▋       | 3/11 [00:00<00:01,  4.40it/s] 36%|███▋      | 4/11 [00:00<00:01,  4.49it/s] 45%|████▌     | 5/11 [00:01<00:01,  4.48it/s] 55%|█████▍    | 6/11 [00:01<00:01,  4.45it/s] 64%|██████▎   | 7/11 [00:01<00:00,  4.37it/s] 73%|███████▎  | 8/11 [00:01<00:00,  4.26it/s] 82%|████████▏ | 9/11 [00:02<00:00,  4.34it/s] 91%|█████████ | 10/11 [00:02<00:00,  4.25it/s]100%|██████████| 11/11 [00:02<00:00,  4.42it/s]100%|██████████| 11/11 [00:02<00:00,  4.39it/s]
+Epoch 16: loss=0.002322, alignment=0.001003, topology=0.013184
+Epoch 17: loss=0.002161, alignment=0.000842, topology=0.013193
+Epoch 18: loss=0.002495, alignment=0.001178, topology=0.013172
+Epoch 19: loss=0.002449, alignment=0.001130, topology=0.013190
+Epoch 20: loss=0.002518, alignment=0.001201, topology=0.013178
+  0%|          | 0/11 [00:00<?, ?it/s]  9%|▉         | 1/11 [00:00<00:02,  4.22it/s]100%|██████████| 11/11 [-00:00<00:00, -34.96it/s]
+  0%|          | 0/11 [00:00<?, ?it/s]  9%|▉         | 1/11 [00:00<00:02,  4.24it/s] 18%|█▊        | 2/11 [00:00<00:02,  4.10it/s] 27%|██▋       | 3/11 [00:00<00:01,  4.16it/s] 36%|███▋      | 4/11 [00:00<00:01,  4.09it/s] 45%|████▌     | 5/11 [00:01<00:01,  4.03it/s] 55%|█████▍    | 6/11 [00:01<00:01,  4.11it/s] 64%|██████▎   | 7/11 [00:01<00:00,  4.13it/s] 73%|███████▎  | 8/11 [00:01<00:00,  4.13it/s] 82%|████████▏ | 9/11 [00:02<00:00,  3.98it/s] 91%|█████████ | 10/11 [00:02<00:00,  3.94it/s]100%|██████████| 11/11 [00:02<00:00,  4.26it/s]100%|██████████| 11/11 [00:02<00:00,  4.13it/s]
+Final AnnData Path: /home/darcy/projects/macrogenes/out/label_agnostic_benchmark/online_mnn/saturn_results/final_adata.h5ad
+Final Metric history csv Path: /home/darcy/projects/macrogenes/out/label_agnostic_benchmark/online_mnn/saturn_results/metric_history.csv
+Final Metric Model Path: /home/darcy/projects/macrogenes/out/label_agnostic_benchmark/online_mnn/saturn_results/final_model.pt
