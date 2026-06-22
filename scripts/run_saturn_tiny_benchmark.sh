@@ -9,6 +9,7 @@ export PYTHONHASHSEED="${PYTHONHASHSEED:-0}"
 SEED="${SEED:-0}"
 DEVICE="${DEVICE:-cuda}"
 DEVICE_NUM="${DEVICE_NUM:-0}"
+MNN="${MNN:-True}"
 
 IN_DATA="${IN_DATA:-data/saturn_run_tiny.csv}"
 WORK_DIR="${WORK_DIR:-out/saturn_tiny_benchmark/}"
@@ -23,6 +24,13 @@ PRETRAIN_EPOCHS="${PRETRAIN_EPOCHS:-20}"
 METRIC_EPOCHS="${METRIC_EPOCHS:-20}"
 PRETRAIN_BATCH_SIZE="${PRETRAIN_BATCH_SIZE:-512}"
 METRIC_BATCH_SIZE="${METRIC_BATCH_SIZE:-512}"
+METRIC_MINER_TYPE="${METRIC_MINER_TYPE:-cross_species}"
+METRIC_TRIPLET_TYPE="${METRIC_TRIPLET_TYPE:-auto}"
+LOCAL_TRIPLET_WEIGHT="${LOCAL_TRIPLET_WEIGHT:-0.0}"
+LOCAL_TRIPLET_TYPE="${LOCAL_TRIPLET_TYPE:-unfiltered}"
+DIVERGENCE_WEIGHT="${DIVERGENCE_WEIGHT:-0.0}"
+DIVERGENCE_TEMPERATURE="${DIVERGENCE_TEMPERATURE:-0.1}"
+DIVERGENCE_SCOPE="${DIVERGENCE_SCOPE:-same_species}"
 
 PRETRAIN_LR="${PRETRAIN_LR:-0.0005}"
 METRIC_LR="${METRIC_LR:-0.001}"
@@ -49,6 +57,14 @@ python fabio-saturn/train-saturn.py \
   --batch_size "$METRIC_BATCH_SIZE" \
   --pretrain_lr "$PRETRAIN_LR" \
   --metric_lr "$METRIC_LR" \
+  --metric_miner_type "$METRIC_MINER_TYPE" \
+  --metric_triplet_type "$METRIC_TRIPLET_TYPE" \
+  --local_triplet_weight "$LOCAL_TRIPLET_WEIGHT" \
+  --local_triplet_type "$LOCAL_TRIPLET_TYPE" \
+  --divergence_weight "$DIVERGENCE_WEIGHT" \
+  --divergence_temperature "$DIVERGENCE_TEMPERATURE" \
+  --divergence_scope "$DIVERGENCE_SCOPE" \
+  --mnn "$MNN" \
   --embedding_model ESM1b \
   --centroid_score_func "$CENTROID_SCORE_FUNC" \
   --centroids_init_path "$CENTROIDS_INIT_PATH" \
