@@ -1,0 +1,6 @@
+run,phase1_parent,causal_contrast,unchanged_factors,changed_factors
+bridge_frozen,frozen_neighbors,True,"alignment implementation, optimizer, learning rate, batches, checkpoint, seed",preservation subsystem
+bridge_mmd,mmd,True,"alignment implementation, optimizer, learning rate, batches, checkpoint, seed",preservation subsystem
+low_mass_ot,partial_ot,False,"checkpoint, seed, evaluation protocol",preservation subsystem; transported mass 0.8 to 0.3
+fused_gw,,False,"checkpoint, seed, evaluation protocol",new fused Gromov-Wasserstein alignment
+anchor_curriculum,frozen_neighbors,False,"checkpoint, seed, evaluation protocol",cycle-consistent anchors; confidence curriculum; preservation subsystem

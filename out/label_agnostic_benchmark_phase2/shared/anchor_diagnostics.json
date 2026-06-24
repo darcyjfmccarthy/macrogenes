@@ -1,0 +1,67 @@
+{
+  "candidate_edges": 6828,
+  "cell_coverage": 0.0453314068990428,
+  "confidence_quantiles": [
+    0.5283516645431519,
+    0.48276036977767944,
+    0.4536435604095459,
+    0.31140339374542236
+  ],
+  "covered_cells": 502,
+  "cycle_support_rate": 0.12067955477445812,
+  "cycle_supported_edges": 824,
+  "fallback_used": true,
+  "macrogene_k_used": 25,
+  "reciprocal_rate": 0.14191564147627417,
+  "rejected_candidates": 6004,
+  "species_pair_diagnostics": [
+    {
+      "candidate_edges": 1519,
+      "cycle_support_rate": 0.10335747202106649,
+      "reciprocal_rate": 0.12705727452271232,
+      "rejected_candidates": 1362,
+      "species_a": "a_queenslandica",
+      "species_b": "c_elegans"
+    },
+    {
+      "candidate_edges": 446,
+      "cycle_support_rate": 0.18834080717488788,
+      "reciprocal_rate": 0.12331838565022421,
+      "rejected_candidates": 362,
+      "species_a": "a_queenslandica",
+      "species_b": "c_gigas"
+    },
+    {
+      "candidate_edges": 1134,
+      "cycle_support_rate": 0.21781305114638447,
+      "reciprocal_rate": 0.18959435626102292,
+      "rejected_candidates": 887,
+      "species_a": "a_queenslandica",
+      "species_b": "c_hemisphaerica"
+    },
+    {
+      "candidate_edges": 1440,
+      "cycle_support_rate": 0.04861111111111111,
+      "reciprocal_rate": 0.10277777777777777,
+      "rejected_candidates": 1370,
+      "species_a": "c_elegans",
+      "species_b": "c_gigas"
+    },
+    {
+      "candidate_edges": 1778,
+      "cycle_support_rate": 0.10686164229471316,
+      "reciprocal_rate": 0.17547806524184478,
+      "rejected_candidates": 1588,
+      "species_a": "c_elegans",
+      "species_b": "c_hemisphaerica"
+    },
+    {
+      "candidate_edges": 511,
+      "cycle_support_rate": 0.1487279843444227,
+      "reciprocal_rate": 0.09001956947162426,
+      "rejected_candidates": 435,
+      "species_a": "c_gigas",
+      "species_b": "c_hemisphaerica"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+/home/darcy/miniconda3/envs/saturn/lib/python3.10/site-packages/louvain/__init__.py:54: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import get_distribution, DistributionNotFound
+Using Device 0
+Set seed to 0
+After loading the anndata a_queenslandica View of AnnData object with n_obs × n_vars = 804 × 44719
+    obs: 'organ', 'cellType', 'species', 'species_type_label', 'truth_labels', 'ref_labels'
+After loading the anndata c_elegans View of AnnData object with n_obs × n_vars = 5275 × 11950
+    obs: 'organ', 'cellType', 'species', 'species_type_label', 'truth_labels', 'ref_labels'
+After loading the anndata c_gigas View of AnnData object with n_obs × n_vars = 2207 × 15879
+    obs: 'organ', 'cellType', 'species', 'species_type_label', 'truth_labels', 'ref_labels'
+    obsm: 'X_umap'
+After loading the anndata c_hemisphaerica View of AnnData object with n_obs × n_vars = 2788 × 17674
+    obs: 'organ', 'cellType', 'species', 'species_type_label', 'truth_labels', 'ref_labels'
+    obsm: 'X_nca', 'X_pca', 'X_tsne', 'X_umap'
+a_queenslandica
+c_elegans
+c_gigas
+c_hemisphaerica
+Loaded centroids and scores
+Loaded Pretrain Model
+Saving Pretrain AnnData
+  0%|          | 0/11 [00:00<?, ?it/s]  9%|▉         | 1/11 [00:00<00:07,  1.37it/s] 18%|█▊        | 2/11 [00:00<00:04,  2.18it/s] 27%|██▋       | 3/11 [00:01<00:02,  2.77it/s] 36%|███▋      | 4/11 [00:01<00:02,  3.30it/s] 45%|████▌     | 5/11 [00:01<00:01,  3.69it/s] 55%|█████▍    | 6/11 [00:01<00:01,  3.84it/s] 64%|██████▎   | 7/11 [00:02<00:00,  4.08it/s] 73%|███████▎  | 8/11 [00:02<00:00,  4.08it/s] 82%|████████▏ | 9/11 [00:02<00:00,  4.00it/s] 91%|█████████ | 10/11 [00:02<00:00,  4.16it/s]100%|██████████| 11/11 [00:03<00:00,  4.42it/s]100%|██████████| 11/11 [00:03<00:00,  3.61it/s]
+-----------------------------
+***STARTING METRIC LEARNING***
+Epoch 1: loss=0.525564, recall@50=0.9588, lambda=4.3344
+Epoch 2: loss=0.307907, recall@50=0.9071, lambda=4.3344
+Epoch 3: loss=0.247573, recall@50=0.8822, lambda=4.3344
+Epoch 4: loss=0.217164, recall@50=0.8631, lambda=4.3344
+Epoch 5: loss=0.200701, recall@50=0.8545, lambda=4.3344
+  0%|          | 0/11 [00:00<?, ?it/s]  9%|▉         | 1/11 [00:00<00:02,  3.77it/s] 18%|█▊        | 2/11 [00:00<00:02,  4.07it/s] 27%|██▋       | 3/11 [00:00<00:01,  4.29it/s] 36%|███▋      | 4/11 [00:00<00:01,  4.48it/s] 45%|████▌     | 5/11 [00:01<00:01,  4.48it/s] 55%|█████▍    | 6/11 [00:01<00:01,  4.65it/s] 64%|██████▎   | 7/11 [00:01<00:00,  4.80it/s] 73%|███████▎  | 8/11 [00:01<00:00,  5.15it/s] 82%|████████▏ | 9/11 [00:01<00:00,  5.22it/s] 91%|█████████ | 10/11 [00:02<00:00,  5.29it/s]100%|██████████| 11/11 [00:02<00:00,  5.28it/s]100%|██████████| 11/11 [00:02<00:00,  4.86it/s]
+Epoch 6: loss=0.285162, recall@50=0.8328, lambda=4.3344
+Epoch 7: loss=0.241148, recall@50=0.8092, lambda=4.3344
+Epoch 8: loss=0.222322, recall@50=0.8013, lambda=4.3344
+Epoch 9: loss=0.206261, recall@50=0.7960, lambda=4.3344
+Epoch 10: loss=0.193315, recall@50=0.7925, lambda=4.3344
+  0%|          | 0/11 [00:00<?, ?it/s]  9%|▉         | 1/11 [00:00<00:01,  5.28it/s] 18%|█▊        | 2/11 [00:00<00:01,  5.15it/s] 27%|██▋       | 3/11 [00:00<00:01,  5.31it/s] 36%|███▋      | 4/11 [00:00<00:01,  5.28it/s] 45%|████▌     | 5/11 [00:00<00:01,  5.28it/s] 55%|█████▍    | 6/11 [00:01<00:00,  5.41it/s] 64%|██████▎   | 7/11 [00:01<00:00,  5.08it/s] 73%|███████▎  | 8/11 [00:01<00:00,  5.28it/s] 82%|████████▏ | 9/11 [00:01<00:00,  5.39it/s] 91%|█████████ | 10/11 [00:01<00:00,  5.12it/s]100%|██████████| 11/11 [00:02<00:00,  5.16it/s]100%|██████████| 11/11 [00:02<00:00,  5.23it/s]
+Epoch 11: loss=0.274152, recall@50=0.7785, lambda=4.3344
+Epoch 12: loss=0.236838, recall@50=0.7712, lambda=4.3344
+Epoch 13: loss=0.215490, recall@50=0.7657, lambda=4.3344
+Epoch 14: loss=0.204986, recall@50=0.7593, lambda=4.3344
+Epoch 15: loss=0.196779, recall@50=0.7542, lambda=4.3344
+  0%|          | 0/11 [00:00<?, ?it/s]  9%|▉         | 1/11 [00:00<00:02,  4.89it/s] 18%|█▊        | 2/11 [00:00<00:01,  5.39it/s] 27%|██▋       | 3/11 [00:00<00:01,  5.52it/s] 36%|███▋      | 4/11 [00:00<00:01,  5.67it/s] 45%|████▌     | 5/11 [00:00<00:01,  5.56it/s] 55%|█████▍    | 6/11 [00:01<00:00,  5.50it/s] 64%|██████▎   | 7/11 [00:01<00:00,  5.44it/s] 73%|███████▎  | 8/11 [00:01<00:00,  3.46it/s] 82%|████████▏ | 9/11 [00:01<00:00,  3.82it/s] 91%|█████████ | 10/11 [00:02<00:00,  4.05it/s]100%|██████████| 11/11 [00:02<00:00,  4.38it/s]100%|██████████| 11/11 [00:02<00:00,  4.59it/s]
+Epoch 16: loss=0.247159, recall@50=0.7478, lambda=4.3344
+Epoch 17: loss=0.228404, recall@50=0.7454, lambda=4.3344
+Epoch 18: loss=0.213464, recall@50=0.7389, lambda=4.3344
+Epoch 19: loss=0.205663, recall@50=0.7359, lambda=4.3344
+Epoch 20: loss=0.199424, recall@50=0.7345, lambda=4.3344
+  0%|          | 0/11 [00:00<?, ?it/s]  9%|▉         | 1/11 [00:00<00:01,  5.42it/s] 18%|█▊        | 2/11 [00:00<00:01,  5.32it/s] 27%|██▋       | 3/11 [00:00<00:01,  5.29it/s] 36%|███▋      | 4/11 [00:00<00:01,  5.51it/s] 45%|████▌     | 5/11 [00:00<00:01,  5.26it/s] 55%|█████▍    | 6/11 [00:01<00:00,  5.09it/s] 64%|██████▎   | 7/11 [00:01<00:00,  5.03it/s] 73%|███████▎  | 8/11 [00:01<00:00,  5.13it/s] 82%|████████▏ | 9/11 [00:01<00:00,  5.06it/s] 91%|█████████ | 10/11 [00:01<00:00,  5.11it/s]100%|██████████| 11/11 [00:02<00:00,  5.42it/s]100%|██████████| 11/11 [00:02<00:00,  5.25it/s]
+  0%|          | 0/11 [00:00<?, ?it/s]  9%|▉         | 1/11 [00:00<00:01,  5.71it/s] 18%|█▊        | 2/11 [00:00<00:01,  5.30it/s] 27%|██▋       | 3/11 [00:00<00:01,  5.43it/s] 36%|███▋      | 4/11 [00:00<00:01,  5.52it/s] 45%|████▌     | 5/11 [00:00<00:01,  5.33it/s] 55%|█████▍    | 6/11 [00:01<00:01,  4.95it/s] 64%|██████▎   | 7/11 [00:01<00:00,  5.04it/s] 73%|███████▎  | 8/11 [00:01<00:00,  5.31it/s] 82%|████████▏ | 9/11 [00:01<00:00,  5.11it/s] 91%|█████████ | 10/11 [00:01<00:00,  5.11it/s]100%|██████████| 11/11 [00:02<00:00,  5.58it/s]100%|██████████| 11/11 [00:02<00:00,  5.33it/s]

@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "runs": {
+    "anchor_curriculum": {
+      "batches": 440,
+      "events": 26,
+      "final_recall_at_50": 0.7345493949792306
+    },
+    "bridge_frozen": {
+      "batches": 440,
+      "events": 38,
+      "final_recall_at_50": 0.6666967672024562
+    },
+    "bridge_mmd": {
+      "batches": 440,
+      "events": 22,
+      "final_recall_at_50": 0.7967431220275722
+    },
+    "fused_gw": {
+      "batches": 440,
+      "events": 32,
+      "final_recall_at_50": 0.6819456986334356
+    },
+    "low_mass_ot": {
+      "batches": 440,
+      "events": 32,
+      "final_recall_at_50": 0.6847269881403889
+    }
+  }
+}

@@ -1,0 +1,1 @@
+run,epoch,batch,species_a,species_b,requested_mass,realized_mass,row_marginal_violation,column_marginal_violation,plan_entropy,transport_cost_mean,transport_cost_p05,transport_cost_p50,transport_cost_p95,structural_cost_mean,active_edges,coverage

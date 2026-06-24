@@ -1,0 +1,1 @@
+run,epoch,batch,record_type,species_a,species_b,coverage,active_edges,mean_confidence,curriculum_fraction,confidence_threshold,confidence_p05,confidence_p50,confidence_p95,cycle_support_mean,candidate_edges,rejected_candidates,reciprocal_rate,cycle_support_rate
